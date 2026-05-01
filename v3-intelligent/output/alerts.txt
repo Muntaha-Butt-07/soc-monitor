@@ -1,0 +1,48 @@
+[2026-05-01 16:32:40] [INFO] ALERT
+May  1 16:32:35 server1 sudo[42921]: muntaha : TTY=pts/0 ; PWD=/opt/soc-monitor-project/v3-intelligent ; USER=root ; COMMAND=./soc.sh
+May  1 16:32:35 server1 sudo[42921]: pam_unix(sudo:session): session opened for user root(uid=0) by muntaha(uid=1000)
+-----------------------------
+[2026-05-01 16:33:44] [INFO] ALERT
+May  1 16:33:39 server1 sudo[43006]: muntaha : TTY=pts/0 ; PWD=/opt/soc-monitor-project/v3-intelligent ; USER=root ; COMMAND=./soc.sh
+May  1 16:33:39 server1 sudo[43006]: pam_unix(sudo:session): session opened for user root(uid=0) by muntaha(uid=1000)
+-----------------------------
+[2026-05-01 16:36:51] [INFO] ALERT
+May  1 16:36:50 server1 sudo[43185]: muntaha : TTY=pts/0 ; PWD=/opt/soc-monitor-project/v3-intelligent ; USER=root ; COMMAND=./soc.sh
+May  1 16:36:50 server1 sudo[43185]: pam_unix(sudo:session): session opened for user root(uid=0) by muntaha(uid=1000)
+-----------------------------
+[2026-05-01 16:37:08] [WARNING] ALERT
+May  1 16:37:07 server1 unix_chkpwd[43297]: password check failed for user (muntaha)
+May  1 16:37:07 server1 gdm-password][43284]: pam_unix(gdm-password:auth): authentication failure; logname=muntaha uid=0 euid=0 tty=/dev/tty1 ruser= rhost=  user=muntaha
+May  1 16:37:07 server1 gdm-password][43284]: gkr-pam: the password for the login keyring was invalid.
+-----------------------------
+[2026-05-01 16:37:14] [WARNING] ALERT
+May  1 16:37:13 server1 unix_chkpwd[43336]: password check failed for user (muntaha)
+May  1 16:37:13 server1 gdm-password][43332]: pam_unix(gdm-password:auth): authentication failure; logname=muntaha uid=0 euid=0 tty=/dev/tty1 ruser= rhost=  user=muntaha
+May  1 16:37:13 server1 gdm-password][43332]: gkr-pam: the password for the login keyring was invalid.
+-----------------------------
+[2026-05-01 16:37:19] [WARNING] ALERT
+May  1 16:37:18 server1 unix_chkpwd[43376]: password check failed for user (muntaha)
+May  1 16:37:18 server1 gdm-password][43372]: pam_unix(gdm-password:auth): authentication failure; logname=muntaha uid=0 euid=0 tty=/dev/tty1 ruser= rhost=  user=muntaha
+May  1 16:37:18 server1 gdm-password][43372]: gkr-pam: the password for the login keyring was invalid.
+-----------------------------
+[2026-05-01 16:37:24] [WARNING] ALERT
+May  1 16:37:23 server1 unix_chkpwd[43417]: password check failed for user (muntaha)
+May  1 16:37:23 server1 gdm-password][43413]: pam_unix(gdm-password:auth): authentication failure; logname=muntaha uid=0 euid=0 tty=/dev/tty1 ruser= rhost=  user=muntaha
+May  1 16:37:23 server1 gdm-password][43413]: gkr-pam: the password for the login keyring was invalid.
+-----------------------------
+[2026-05-01 16:37:26] [WARNING] ALERT
+May  1 16:37:26 server1 unix_chkpwd[43450]: password check failed for user (muntaha)
+May  1 16:37:26 server1 gdm-password][43441]: pam_unix(gdm-password:auth): authentication failure; logname=muntaha uid=0 euid=0 tty=/dev/tty1 ruser= rhost=  user=muntaha
+May  1 16:37:26 server1 gdm-password][43441]: gkr-pam: the password for the login keyring was invalid.
+-----------------------------
+[2026-05-01 16:37:33] [WARNING] ALERT
+May  1 16:37:32 server1 unix_chkpwd[43495]: password check failed for user (muntaha)
+May  1 16:37:32 server1 gdm-password][43482]: pam_unix(gdm-password:auth): authentication failure; logname=muntaha uid=0 euid=0 tty=/dev/tty1 ruser= rhost=  user=muntaha
+May  1 16:37:32 server1 gdm-password][43482]: gkr-pam: the password for the login keyring was invalid.
+-----------------------------
+[2026-05-01 16:37:38] [INFO] ALERT
+May  1 16:37:37 server1 gdm-password][43533]: gkr-pam: unlocked login keyring
+-----------------------------
+[2026-05-01 16:43:07] [INFO] ALERT
+May  1 16:43:06 server1 gdm-password][44941]: gkr-pam: unlocked login keyring
+-----------------------------
